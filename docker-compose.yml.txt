@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:12
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: wand
+  redis:
+    image: redis:alpine
+  web:
+    image: nginx:alpine
+    ports:
+      - "80:80"
